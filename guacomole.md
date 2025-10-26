@@ -1,4 +1,0 @@
-#guacamole
-##ingredients
-##instructions
-
